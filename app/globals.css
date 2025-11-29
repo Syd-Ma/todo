@@ -1,21 +1,74 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+body{
+    margin: 0;
+    padding: 0;
 }
+.mainContainer{
+    display: flex;
+    flex-direction: column;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+    align-items: center;
+    align-content: center;
+    margin-top: 0;
+    padding: 0;
+    width:100%;
+    height: 100vh;
+    background-image: url('../public/back.png');
+    background-color: #94AE58;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
 }
+.addTask{
+    margin-top: 110px;
+}
+.input{
+    background-color: #C79D6D;
+    opacity: 0.8;
+    color: white;
+    border: none;
+    width: 200px;
+    height: 25px;
+    border-radius: 7.5px;
+    margin-right: 5px;
+}
+.addTaskBut{
+    background-color: #C79D6D;
+    color: white;
+    border: none;
+    width: 25px;
+    height: 25px;
+    border-radius: 7.5px;
+}
+.task{
+    margin-top: 10px;
+    font-size: 20px;
+    font-weight: 1000;
+    color: #C79D6D;
+}
+.task1{
+    margin-top: 20px;
+}
+.h{
+    margin-top: 50px;
+    font-size: 36px;
+    font-weight: bold;
+    color: #fff;
+}
+.taskAndClear{
+    display: flex;
+    flex-direction: column;
 
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+}
+.tasks{
+    height: 353px;
+}
+.clearButton{
+    background-color: #C79D6D;
+    opacity: 0.8;
+    color: white;
+    border: none;
+    width: 230px;
+    height: 25px;
+    border-radius: 7.5px;
 }
